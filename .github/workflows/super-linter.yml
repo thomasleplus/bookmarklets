@@ -52,7 +52,7 @@ jobs:
       # Checkout the code base #
       ##########################
       - name: Checkout Code
-        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        uses: actions/checkout@v7.0.1
         with:
           # Full git history is needed to get a proper list of changed
           # files within `super-linter`
@@ -63,7 +63,7 @@ jobs:
       # Run Linter against code base #
       ################################
       - name: Lint Code Base
-        uses: super-linter/super-linter@2da136927bd4a73596db63044b504547c62cb854 # v9.0.0
+        uses: super-linter/super-linter@v9.0.0
         env:
           BIOME_CONFIG_PATH: .biome.json
           DEFAULT_BRANCH: main
